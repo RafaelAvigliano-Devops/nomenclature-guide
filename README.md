@@ -269,9 +269,3 @@ swarm-prd-spo-mgr-01          # Docker Swarm local
 - [ ] Revisar periodicamente
 
 ---
-
-## Referências
-
-- [AWS Naming Best Practices](https://docs.aws.amazon.com)
-- [Kubernetes Naming Conventions](https://kubernetes.io/docs)
-- [Azure Resource Naming](https://learn.microsoft.com/azure)
